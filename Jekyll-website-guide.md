@@ -1,5 +1,3 @@
-# Jekyll website guide
-
 Version 1.1: 2024/05/08
 
 The website is made with Jekyll, the engine behind GitHub pages, so their [guide](https://jekyllrb.com/) is a useful resource.
