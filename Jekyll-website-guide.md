@@ -86,8 +86,9 @@ The files in the directories `_includes` and `_layouts` on the website are modif
 For example, adding a new page layout is done by adding a `page.html` file to the `_layouts` folder. See more below.
 
 ## Directory structure
+Jekyll is a **static site generator**: a system which combines page templates and text to generate a plain HTML site. The actual site files are put in a directory called `_site`. The other directories and files are used to construct said site and are described below, in order for you to know where are the files you should change if you wish to make updates to the site.  
 
-This section describes the directory structure of the site. Most likely you do not need to make changes to layouts (`_layouts`) or snippets (`_includes`) as these contain design rather than content.
+Most likely you do not need to make changes to layouts (`_layouts`) or snippets (`_includes`) as these contain design rather than content.
 
 Changes you will likely make are to add new assets (`assets`), new blog posts (`_posts`) or new pages (`.md` and `.html` files in the root directory).
 
