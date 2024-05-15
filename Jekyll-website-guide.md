@@ -12,7 +12,7 @@ The website is made with Jekyll, the engine behind GitHub pages, so their [guide
 ## Running locally (optional)
 
 > [!NOTE]
-> If you understand the website structure and since we plan to use a dev instance of the site, then it may not be needed to run the site locally, just to make chances and use the instructions in the section below [Adding updates to website](#adding-updates-to-website) to add them.
+> If you understand the website structure and since we plan to use a dev instance of the site, then it may not be needed to run the site locally, just to make changes and use the instructions in the section below [Adding updates to website](#adding-updates-to-website) to add them.
 
 You need to install `ruby` and the gems (packages) `bundler` and `jekyll`. Please follow [these instructions](https://jekyllrb.com/docs/installation/).
 
